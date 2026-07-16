@@ -1,0 +1,10 @@
+{
+  "name": "Sada Al-Arab Android App",
+  "description": "Android Native Wrapper for Sada Al-Arab with Firebase Auth and WebView",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
